@@ -33,6 +33,10 @@
 	"linter": {
 		"enabled": true,
 		"rules": {
+			"correctness": {
+				"noUnusedImports": { "fix": "safe", "level": "error" },
+				"noUnusedVariables": { "fix": "safe", "level": "error" }
+			},
 			"nursery": {
 				"useSortedClasses": {
 					"fix": "safe",
