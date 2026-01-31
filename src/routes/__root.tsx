@@ -6,8 +6,7 @@ import {
 	Scripts,
 } from "@tanstack/react-router";
 import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
-import { ThemeProvider } from "@/components/theme-provider";
-import { Navbar } from "@/components/web/navbar";
+import { ThemeProvider } from "@/components/web/theme-provider";
 import TanStackQueryDevtools from "../integrations/tanstack-query/devtools";
 import appCss from "../styles.css?url";
 
@@ -48,7 +47,6 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 			</head>
 			<body>
 				<ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
-					<Navbar />
 					{children}
 				</ThemeProvider>
 				<TanStackDevtools

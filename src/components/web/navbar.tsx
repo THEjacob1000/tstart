@@ -1,5 +1,6 @@
-import { ModeToggle } from "../theme-toggle";
-import { Button } from "../ui/button";
+import { Link } from "@tanstack/react-router";
+import { buttonVariants } from "../ui/button";
+import { ModeToggle } from "./theme-toggle";
 
 export const Navbar = () => {
 	return (
@@ -16,8 +17,15 @@ export const Navbar = () => {
 
 				<div className="flex items-center gap-3">
 					<ModeToggle />
-					<Button variant="secondary">Login</Button>
-					<Button>Sign Up</Button>
+					<Link
+						className={buttonVariants({ variant: "secondary" })}
+						to="/login"
+					>
+						Login
+					</Link>
+					<Link className={buttonVariants()} to="/signup">
+						Sign Up
+					</Link>
 				</div>
 			</div>
 		</div>
